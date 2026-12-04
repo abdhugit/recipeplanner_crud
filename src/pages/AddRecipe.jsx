@@ -15,7 +15,7 @@ function AddRecipe() {
   const addRecipe = async () => {
     try {
       let apiResponse = await axios.post(
-        "http://localhost:3000/recipes",
+        "https://recipeplanner-be.onrender.com/recipes",
         recipe,
       );
 
